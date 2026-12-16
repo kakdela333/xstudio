@@ -1,4 +1,12 @@
 // ---------- actions ----------
+function cleanUrl(u) {
+  return String(u || "")
+    .trim()
+    .replace(/\/+$/, "")
+    .replace(/\/rest\/v1$/, "")
+    .replace(/\/rest$/, "");
+}
+
 document.addEventListener("click", (e) => {
   const tabBtn = e.target.closest("nav.tabs button");
   if (tabBtn) {
@@ -132,7 +140,7 @@ document.addEventListener("click", (e) => {
   }
 
   if (act === "save-sync") {
-    const url = document.getElementById("sy-url").value.trim();
+    const url = cleanUrl(document.getElementById("sy-url").value);
     const key = document.getElementById("sy-key").value.trim();
     if (!url || !key) { toast("Нужны URL и ключ"); return; }
     state.sync = { url, key, on: true, at: "", state: "off" };
@@ -144,12 +152,14 @@ document.addEventListener("click", (e) => {
 
   if (act === "sync-push") {
     if (!syncReady()) { toast("Сначала включи синхронизацию"); return; }
+    state.sync.url = cleanUrl(state.sync.url);
     pushNow(false);
     return;
   }
 
   if (act === "sync-pull") {
     if (!syncReady()) { toast("Сначала включи синхронизацию"); return; }
+    state.sync.url = cleanUrl(state.sync.url);
     pullNow(false);
     return;
   }
