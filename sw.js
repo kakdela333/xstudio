@@ -1,6 +1,6 @@
-const CACHE = "xstudio-v2";
-const FILES = ["./", "./index.html", "./style.css", "./app.js", "./manifest.webmanifest",
-  "./icons/icon-180.png", "./icons/icon-192.png"];
+const CACHE = "xstudio-v3";
+const FILES = ["./", "./index.html", "./style.css", "./app.js", "./ui.js", "./actions.js",
+  "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
