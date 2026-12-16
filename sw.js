@@ -1,4 +1,4 @@
-const CACHE = "xstudio-v5";
+const CACHE = "xstudio-v6";
 const FILES = ["./", "./index.html", "./style.css", "./app.js", "./ui.js", "./actions.js",
   "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png"];
 
