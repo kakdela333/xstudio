@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>X Studio</title>
+<meta name="theme-color" content="#0f1520">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="X Studio">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div>
+    <h1>X Studio</h1>
+    <div class="handle" id="handle">@SameFramer</div>
+  </div>
+  <div class="pill">3 поста · 25 ответов</div>
+</header>
+
+<div id="installHint" style="display:none;margin:12px 14px 0;padding:12px;border:1px solid #1d2532;border-radius:12px;background:#0f1520;font-size:12px;color:#b4bfce;line-height:1.5">
+  Чтобы поставить на iPhone: <b>Поделиться</b> (квадрат со стрелкой) → <b>На экран «Домой»</b>.
+  Тогда откроется без адресной строки, как обычное приложение.
+</div>
+
+<main id="view"></main>
+
+<nav class="tabs">
+  <button data-tab="today"><span class="ico">◈</span>Сегодня</button>
+  <button data-tab="posts"><span class="ico">✎</span>Посты</button>
+  <button data-tab="replies"><span class="ico">✉</span>Ответы</button>
+  <button data-tab="stats"><span class="ico">◔</span>Цифры</button>
+  <button data-tab="more"><span class="ico">⚙</span>Ещё</button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
