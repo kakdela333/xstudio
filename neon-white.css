@@ -1,0 +1,52 @@
+/* White neon overrides on top of the dark base. */
+:root {
+  --cyan: #ffffff;
+  --cyan-soft: rgba(255, 255, 255, 0.10);
+  --magenta: #d6d6de;
+  --magenta-soft: rgba(255, 255, 255, 0.07);
+  --glow-cyan: 0 0 22px rgba(255, 255, 255, 0.35);
+  --glow-magenta: 0 0 22px rgba(255, 255, 255, 0.22);
+}
+
+html, body {
+  background:
+    radial-gradient(70% 42% at 12% -6%, rgba(255, 255, 255, 0.10) 0%, transparent 60%),
+    radial-gradient(60% 38% at 96% 4%, rgba(255, 255, 255, 0.06) 0%, transparent 62%),
+    #050507;
+}
+
+header.top { box-shadow: 0 1px 0 rgba(255, 255, 255, 0.14); }
+header.top h1 { text-shadow: 0 0 18px rgba(255, 255, 255, 0.45); }
+.pill { border-color: rgba(255, 255, 255, 0.35); }
+
+.card.accent { border-color: rgba(255, 255, 255, 0.34); box-shadow: 0 0 26px rgba(255, 255, 255, 0.07); }
+.card.violet { border-color: rgba(255, 255, 255, 0.22); box-shadow: 0 0 26px rgba(255, 255, 255, 0.05); }
+
+.tile::before { background: #ffffff; box-shadow: 0 0 18px rgba(255, 255, 255, 0.85); }
+.tile .value { text-shadow: 0 0 24px rgba(255, 255, 255, 0.55); }
+.tile.violet .value { color: #d6d6de; text-shadow: 0 0 22px rgba(255, 255, 255, 0.32); }
+.tile.violet::before { box-shadow: 0 0 14px rgba(255, 255, 255, 0.45); }
+.tile.warn .value { text-shadow: 0 0 22px rgba(253, 224, 71, 0.4); }
+
+button.primary { background: #ffffff; color: #0a0a0f; box-shadow: 0 0 24px rgba(255, 255, 255, 0.45); }
+button.accent { background: rgba(255, 255, 255, 0.10); color: #ffffff; border-color: rgba(255, 255, 255, 0.32); }
+
+.bar > i { background: linear-gradient(90deg, #9a9aa6, #ffffff); box-shadow: 0 0 16px rgba(255, 255, 255, 0.6); }
+.bar.violet > i { background: linear-gradient(90deg, #6b6b76, #d6d6de); box-shadow: 0 0 14px rgba(255, 255, 255, 0.35); }
+
+.check.on { background: #ffffff; border-color: #ffffff; box-shadow: 0 0 14px rgba(255, 255, 255, 0.6); }
+.check.on::after { border-color: #0a0a0f; }
+
+input:focus, textarea:focus, select:focus {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.14), 0 0 18px rgba(255, 255, 255, 0.18);
+}
+
+nav.tabs {
+  border-color: rgba(255, 255, 255, 0.26);
+  box-shadow: 0 0 28px rgba(255, 255, 255, 0.16), 0 14px 34px rgba(0, 0, 0, 0.55);
+}
+
+nav.tabs button.active { color: #0a0a0f; background: #ffffff; box-shadow: 0 0 20px rgba(255, 255, 255, 0.55); }
+
+.toast { background: #ffffff; color: #0a0a0f; box-shadow: 0 0 26px rgba(255, 255, 255, 0.5); }
