@@ -1,6 +1,6 @@
-const CACHE = "xstudio-v11";
+const CACHE = "xstudio-v12";
 const FILES = ["./", "./index.html", "./style.css", "./neon-white.css", "./app.js", "./ui.js",
-  "./actions.js", "./scroll-fix.js", "./manifest.webmanifest",
+  "./actions.js", "./scroll-fix.js", "./counter-mode.js", "./manifest.webmanifest",
   "./icons/icon-180.png", "./icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
@@ -18,7 +18,6 @@ self.addEventListener("activate", (e) => {
   );
 });
 
-// Network first: fresh files whenever online, cache only as offline fallback.
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
   e.respondWith(
